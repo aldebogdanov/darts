@@ -1,0 +1,8 @@
+.gradle/
+.kotlin/
+build/
+local.properties
+keystore.properties
+.DS_Store
+/darts-*.apk
+server/darts-server-linux-amd64
